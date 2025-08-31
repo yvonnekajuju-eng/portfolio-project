@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: whitesmoke;
+  color: black;
+  margin-left: 20px;
+}
+
+h1,
+h2 {
+  color: black;
+  text-decoration: underline;
+}
+
+img {
+  max-width: 30%;
+  height: 30vh;
+  width: 30vw;
+  border-radius: 50%;
+  object-fit: cover;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+input,
+textarea,
+button {
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+button {
+  background-color: skyblue;
+  color: white;
+  border: none;
+}
+
+.profile-image {
+  border-radius: 40%;
+  max-width: 100%;
+  height: 400px;
+  width: 400px;
+  object-fit: cover;
+}
+#projects :nth-child(odd) {
+  background-color: #f9f9f9;
+  baseline-shift: 0;
+}
